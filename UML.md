@@ -1,1 +1,1 @@
-[[images/UML.png]]
+[[uml.png]]
