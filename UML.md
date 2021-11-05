@@ -1,1 +1,1 @@
-a UML is added to project 1 
+[[images/UML.png]]
